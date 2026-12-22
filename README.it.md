@@ -21,7 +21,7 @@ inferenza per randomizzazione per gli effetti del leader (RIFLE) di Berry e Fowl
 </div>
 
 > [!IMPORTANT]
-> **Risultato.** Con rumore autoregressivo di coefficiente 0,217 e nessun effetto del sindaco, la cucitura delle lacune
+> **Risultato.** Con rumore autoregressivo di coefficiente 0,217 e nessun effetto del sindaco, l'unione delle lacune
 > predefinita del pacchetto rifiuta l'ipotesi nulla vera nel **76,6%** delle basi con la lacuna nel periodo 9 e
 > nell'**89,4%** con la lacuna accanto a un cambio di sindaco, nel panel di 5.468 comuni brasiliani. Con 50 comuni, la
 > stessa lacuna dà dal 6,8% all'8,2%. L'opzione `nostitch` del pacchetto stesso elimina questa inflazione (dall'1,2% al
@@ -106,7 +106,7 @@ La Tabella 1 completa, con il numero effettivo di comuni e di osservazioni in og
 
 | Si afferma | Non si afferma |
 |---|---|
-| La cucitura predefinita gonfia l'ampiezza del test quando la lacuna separa sindaci diversi, in presenza di correlazione seriale, e più nei panel ampi esaminati | Che un qualsiasi risultato pubblicato da Berry e Fowler sia errato |
+| L'unione predefinita gonfia l'ampiezza del test quando la lacuna separa sindaci diversi, in presenza di correlazione seriale, e più nei panel ampi esaminati | Che un qualsiasi risultato pubblicato da Berry e Fowler sia errato |
 | `nostitch` elimina questa inflazione nelle celle testate, con potenza simile a quella del controllo dove è stata misurata | Che `nostitch` sia una garanzia universale, o che preservi la potenza in ogni posizione della lacuna |
 | La quota di lacune accanto a un cambio di leader è una diagnosi utile | Che sia una regola sufficiente; o che la relazione con N sia isolata dalla composizione del panel |
 

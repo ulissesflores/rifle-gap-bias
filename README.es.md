@@ -21,7 +21,7 @@ de inferencia por aleatorización para efectos del líder (RIFLE) de Berry y Fow
 </div>
 
 > [!IMPORTANT]
-> **Hallazgo.** Con ruido autorregresivo de coeficiente 0,217 y ningún efecto del alcalde, la costura de lagunas por
+> **Hallazgo.** Con ruido autorregresivo de coeficiente 0,217 y ningún efecto del alcalde, la unión de lagunas por
 > defecto del paquete rechaza la hipótesis nula verdadera en el **76,6%** de las bases con la laguna en el período 9 y
 > en el **89,4%** con la laguna junto a un cambio de alcalde, en el panel de 5.468 municipios brasileños. Con 50
 > municipios, la misma laguna da del 6,8% al 8,2%. La propia opción `nostitch` del paquete elimina esta inflación (del
@@ -106,7 +106,7 @@ La Tabla 1 completa, con el número efectivo de municipios y de observaciones en
 
 | Se afirma | No se afirma |
 |---|---|
-| La costura por defecto infla el tamaño de la prueba cuando la laguna separa alcaldes distintos, bajo correlación serial, y más en los paneles grandes examinados | Que algún resultado publicado de Berry y Fowler sea erróneo |
+| La unión por defecto infla el tamaño de la prueba cuando la laguna separa alcaldes distintos, bajo correlación serial, y más en los paneles grandes examinados | Que algún resultado publicado de Berry y Fowler sea erróneo |
 | `nostitch` elimina esta inflación en las celdas probadas, con una potencia similar a la del control donde se midió | Que `nostitch` sea una garantía universal, o que preserve la potencia en toda posición de la laguna |
 | La proporción de lagunas junto a un cambio de líder es un diagnóstico útil | Que sea una regla suficiente; o que la relación con N esté aislada de la composición del panel |
 

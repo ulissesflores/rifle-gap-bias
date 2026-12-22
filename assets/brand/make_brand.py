@@ -137,13 +137,16 @@ LANGS = {
         "rtl": False,
         "kicker": "PACOTE DE REPLICAÇÃO · TESTE RIFLE, BERRY E FOWLER",
         "title": ("Dado faltando na troca de prefeito", "faz o teste dizer que o prefeito importa"),
-        "thesis": "Uma lacuna junto a uma troca de prefeito basta para rejeitar um nulo verdadeiro.",
+        "thesis": "Uma lacuna junto a uma troca de prefeito basta para rejeitar uma hipótese nula verdadeira.",
         "sub": "Painel de {n} municípios · {bases} bases por célula · {perm} permutações cada",
-        "hero": "das bases rejeitam um nulo verdadeiro:\nlacuna junto a uma troca de\nprefeito, costura padrão",
+        "hero": "das bases rejeitam uma hipótese\nnula verdadeira: lacuna junto a\numa troca de prefeito, junção padrão",
         "cards": (
-            ("50 MUNICÍPIOS", "Lacuna junto a uma troca de\nprefeito, costura padrão."),
+            ("50 MUNICÍPIOS", "Lacuna junto a uma troca de\nprefeito, junção padrão."),
             ("1.000 MUNICÍPIOS", "A mesma lacuna e o mesmo\npadrão, em um painel maior."),
-            ("5.468 MUNICÍPIOS", "O painel brasileiro completo:\no teste rejeita quase 9 em 10."),
+            (
+                "5.468 MUNICÍPIOS",
+                "O painel brasileiro completo:\no teste rejeita a maioria das\nhipóteses nulas verdadeiras.",
+            ),
             ("5.468, OPÇÃO NOSTITCH", "A mesma lacuna, com a opção\nnostitch do próprio pacote."),
         ),
     },
@@ -157,16 +160,16 @@ LANGS = {
         ),
         "thesis": "Una laguna junto a un cambio de alcalde basta para rechazar la nula verdadera.",
         "sub": "Panel de {n} municipios · {bases} bases por celda · {perm} permutaciones cada una",
-        "hero": "de las bases rechazan una nula\nverdadera: laguna junto a un cambio\nde alcalde, costura por defecto",
+        "hero": "de las bases rechazan una hipótesis\nnula verdadera: laguna junto a un cambio\nde alcalde, unión por defecto",
         "cards": (
-            ("50 MUNICIPIOS", "Laguna junto a un cambio de\nalcalde, costura por defecto."),
+            ("50 MUNICIPIOS", "Laguna junto a un cambio de\nalcalde, unión por defecto."),
             (
                 "1.000 MUNICIPIOS",
                 "La misma laguna y el mismo\nvalor por defecto, en un panel mayor.",
             ),
             (
                 "5.468 MUNICIPIOS",
-                "El panel brasileño completo:\nla prueba rechaza casi 9 de cada 10.",
+                "El panel brasileño completo:\nla prueba rechaza la mayoría de\nlas hipótesis nulas.",
             ),
             (
                 "5.468, OPCIÓN NOSTITCH",
@@ -181,11 +184,14 @@ LANGS = {
         "title": ("Dati mancanti al cambio di sindaco", "fanno dire al test che il sindaco conta"),
         "thesis": "Una lacuna accanto a un cambio di sindaco basta a rifiutare un'ipotesi nulla vera.",
         "sub": "Panel di {n} comuni · {bases} basi per cella · {perm} permutazioni ciascuna",
-        "hero": "delle basi rifiuta un'ipotesi nulla\nvera: lacuna accanto a un cambio\ndi sindaco, cucitura predefinita",
+        "hero": "delle basi rifiuta un'ipotesi nulla\nvera: lacuna accanto a un cambio\ndi sindaco, unione predefinita",
         "cards": (
-            ("50 COMUNI", "Lacuna accanto a un cambio di\nsindaco, cucitura predefinita."),
+            ("50 COMUNI", "Lacuna accanto a un cambio di\nsindaco, unione predefinita."),
             ("1.000 COMUNI", "La stessa lacuna e la stessa\nimpostazione, in un panel più grande."),
-            ("5.468 COMUNI", "Il panel brasiliano completo:\nil test rifiuta quasi 9 volte su 10."),
+            (
+                "5.468 COMUNI",
+                "Il panel brasiliano completo:\nil test rifiuta la maggior parte\ndelle ipotesi nulle.",
+            ),
             ("5.468, OPZIONE NOSTITCH", "La stessa lacuna, con l'opzione\nnostitch del pacchetto."),
         ),
     },
@@ -196,11 +202,11 @@ LANGS = {
         "title": ("נתונים חסרים בהחלפת ראש עיר", "גורמים למבחן לומר שראש העיר משנה"),
         "thesis": "פער אחד לצד החלפת ראש עיר מספיק כדי לדחות השערת אפס נכונה.",
         "sub": "פאנל של {n} עיריות · {bases} מאגרי נתונים בכל תא · {perm} תמורות בכל אחד",
-        "hero": "מהמאגרים דוחים השערת אפס נכונה:\nפער לצד החלפת ראש עיר,\nתפירה ברירת מחדל",
+        "hero": "מהמאגרים דוחים השערת אפס נכונה:\nפער לצד החלפת ראש עיר,\nתפירה כברירת מחדל",
         "cards": (
-            ("50 עיריות", "פער לצד החלפת ראש עיר,\nתפירה ברירת מחדל."),
+            ("50 עיריות", "פער לצד החלפת ראש עיר,\nתפירה כברירת מחדל."),
             ("1,000 עיריות", "אותו פער ואותה ברירת מחדל,\nבפאנל גדול יותר."),
-            ("5,468 עיריות", "הפאנל הברזילאי המלא:\nהמבחן דוחה כמעט 9 מתוך 10."),
+            ("5,468 עיריות", "הפאנל הברזילאי המלא:\nהמבחן דוחה את רוב השערות האפס."),
             ("5,468, האפשרות NOSTITCH", "אותו פער, עם האפשרות\nnostitch של החבילה עצמה."),
         ),
     },
@@ -425,18 +431,20 @@ def banner(lang, theme, t, nums):
     c.rect(0, 312, 1280, 8, fc=t["accent"], ec="none")
     mark(c, t, 64, 268)
     c.text(150, 266, L["kicker"], maxw=700, color=t["muted"], fontsize=13, va="center")
+    hero = nums.get("hero")
+    wide = 820 if hero else 1150
     bold = {"color": t["ink"], "fontsize": 40, "fontweight": "bold"}
-    c.text(64, 206, L["title"][0], maxw=820, **bold)
-    c.text(64, 150, L["title"][1], maxw=820, **bold)
-    c.text(64, 92, L["thesis"], maxw=820, color=t["accent"], fontsize=17)
-    c.text(64, 52, L["sub"].format(**nums["sub"]), maxw=820, color=t["muted"], fontsize=13)
-    hero = nums["hero"]
-    c.box(930, 52, 286, 216, 10, fc=t["card"], ec=t["line"], lw=1)
-    c.text(954, 196, hero["value"], maxw=240, color=t["accent"], fontsize=54, fontweight="bold")
-    c.text(954, 150, L["hero"], maxw=240, color=t["ink"], fontsize=14, va="top")
-    if hero.get("bar") is not None:
-        c.box(954, 72, 238, 14, 4, fc=t["line"], ec="none")
-        c.box(954, 72, max(238 * hero["bar"], 8), 14, 4, fc=t["accent"], ec="none")
+    c.text(64, 206, L["title"][0], maxw=wide, **bold)
+    c.text(64, 150, L["title"][1], maxw=wide, **bold)
+    c.text(64, 92, L["thesis"], maxw=wide, color=t["accent"], fontsize=17)
+    c.text(64, 52, L["sub"].format(**nums["sub"]), maxw=wide, color=t["muted"], fontsize=13)
+    if hero:
+        c.box(930, 52, 286, 216, 10, fc=t["card"], ec=t["line"], lw=1)
+        c.text(954, 196, hero["value"], maxw=240, color=t["accent"], fontsize=54, fontweight="bold")
+        c.text(954, 150, L["hero"], maxw=240, color=t["ink"], fontsize=14, va="top")
+        if hero.get("bar") is not None:
+            c.box(954, 72, 238, 14, 4, fc=t["line"], ec="none")
+            c.box(954, 72, max(238 * hero["bar"], 8), 14, 4, fc=t["accent"], ec="none")
     c.save(stem("banner", lang, theme), t["bg"])
 
 
@@ -484,11 +492,13 @@ def main():
     for lang in LANGS:
         for theme, t in themes().items():
             banner(lang, theme, t, nums_by_lang[lang])
-            cards(lang, theme, t, nums_by_lang[lang])
+            if globals().get("CARDS", True):
+                cards(lang, theme, t, nums_by_lang[lang])
     write_sheet = globals().get("sheet")
     if write_sheet:
         write_sheet()
-    print(f"drew {len(LANGS) * 4} pictures in {OUT}")
+    per_language = 4 if globals().get("CARDS", True) else 2
+    print(f"drew {len(LANGS) * per_language} pictures in {OUT}")
 
 
 if __name__ == "__main__":
