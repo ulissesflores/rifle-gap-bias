@@ -24,7 +24,7 @@ interrogate .
 
 ## Rules
 
-1. **Every published number is asserted by a test.** If a number changes, change the test and say why in the pull request.
+1. **Every published number is asserted by a test.** If a number changes, change the test and say why in the pull request. New functionality (a script, a stage, a figure) comes with a test in `tests/`, added in the same pull request; the CI runs the suite on every pull request.
 2. **Never edit a frozen file.** Frozen: `data/PREREGISTRATION.md`, `data/congelado/`, `data/origem/`, `data/mandatos.csv`, `data/mascara_indice.csv`, `data/parametros.json`, `output/`, `docs/paper/`, `runs/`, `requirements.lock`, `code/`, `scripts/`, `tests/`, `stata/`, `run_all.py`, `configs/stages.json`. A correction goes in a dated erratum or a new version, never in place.
 3. **Check the seal before and after your change** with `python scripts/verify_chain.py` (the exit code is the number of mismatches; it must stay 0). Files under the seal: 70, recorded in `runs/20261107T213017Z/manifest.json`. Under the seal: `data/PREREGISTRATION.md`, `data/congelado/`, `data/origem/`, `data/mandatos.csv`, `data/mascara_indice.csv`, `data/parametros.json`, `docs/paper/`, `requirements.lock`, `code/`, `scripts/`, `tests/`, `stata/`, `run_all.py`, `configs/stages.json`. Frozen by this rule only, so a change there would not make the check fail: `output/` (files sealed: 5 of 29), `runs/` (files sealed: 0 of 2); `.github/` and the community files are outside it; if a sealed file must change, say so in the pull request, because it needs a new seal and a new version.
 4. **No private data.** No personal paths, tokens or private e-mail addresses; the author's public metadata is the only exception.
