@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-light.svg">
+  <img src="assets/brand/banner-dark.svg" width="100%" alt="Missing data at a change of mayor makes the test say the mayor matters: 89.4% of datasets reject a true null in the panel of 5,468 municipalities">
+</picture>
+
 # Does a mayor improve a city beyond chance? Missing data at a change of mayor makes the test say yes
 
 **In a large panel, one missing period next to a change of mayor, in many municipalities, is enough for Berry and
@@ -20,6 +25,17 @@ Fowler's randomization inference test for leader effects (RIFLE) to detect a lea
 > stitching rejects the true null in **76.6%** of the datasets with the gap in period 9 and in **89.4%** with the gap
 > next to a change of mayor, in the panel of 5,468 Brazilian municipalities. With 50 municipalities, the same gap
 > gives 6.8% to 8.2%. The package's own `nostitch` option removes this inflation (1.2% to 2.0% in the full panel).
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-light.svg">
+  <img src="assets/brand/cards-dark.svg" width="100%" alt="Share of datasets that reject a true null with the gap next to a change of mayor: 6.8% with 50 municipalities, 35.2% with 1,000, 89.4% with 5,468; with the nostitch option, 1.2%">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/verify-light.gif">
+  <img src="assets/demo/verify-dark.gif" width="100%" alt="Terminal: scripts/verify_chain.py prints CHAIN INTACT with the chain head, then 447 of 500 datasets reject a true null (89.4%)">
+</picture></p>
+<p align="center"><sub>Terminal recording: the hash chain is verified offline, then the headline number is read from the sealed results file (<code>assets/demo/verify-*.tape</code>, recorded with vhs; the terminal text is in English).</sub></p>
 
 ## The paper
 
@@ -118,6 +134,7 @@ data/            mandatos.csv (anonymized tenures), mascara_indice.csv, parametr
 data/congelado/  21 outputs of the origin study with pinned sha256
 data/origem/     hash chains of the origin study (pilot, analysis, preregistration)
 docs/paper/      the paper in four editions (PDF and DOCX)
+assets/         README pictures drawn by code (brand/) and terminal recordings (demo/); outside the seal
 docs/            algorithm.md (formal specification of the test and the mechanism) and the log of the
                  full run (byte-for-byte equality)
 locales/         figure and table labels in pt-BR, en, es and it

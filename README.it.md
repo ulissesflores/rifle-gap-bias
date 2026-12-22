@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-it-light.svg">
+  <img src="assets/brand/banner-it-dark.svg" width="100%" alt="Dati mancanti al cambio di sindaco fanno dire al test che il sindaco conta: l'89,4% delle basi rifiuta un'ipotesi nulla vera nel panel di 5.468 comuni">
+</picture>
+
 # Il sindaco migliora la città oltre il caso? Un dato mancante al cambio di sindaco fa dire sì al test
 
 **In un panel ampio, un periodo mancante accanto a un cambio di sindaco, in molti comuni, basta perché il test di
@@ -21,6 +26,17 @@ inferenza per randomizzazione per gli effetti del leader (RIFLE) di Berry e Fowl
 > nell'**89,4%** con la lacuna accanto a un cambio di sindaco, nel panel di 5.468 comuni brasiliani. Con 50 comuni, la
 > stessa lacuna dà dal 6,8% all'8,2%. L'opzione `nostitch` del pacchetto stesso elimina questa inflazione (dall'1,2% al
 > 2,0% nel panel completo).
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-it-light.svg">
+  <img src="assets/brand/cards-it-dark.svg" width="100%" alt="Quota di basi che rifiutano un'ipotesi nulla vera con la lacuna accanto a un cambio di sindaco: 6,8% con 50 comuni, 35,2% con 1.000, 89,4% con 5.468; con l'opzione nostitch, 1,2%">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/verify-light.gif">
+  <img src="assets/demo/verify-dark.gif" width="100%" alt="Terminale: scripts/verify_chain.py stampa CHAIN INTACT con la testa della catena e poi 447 basi su 500 rifiutano un'ipotesi nulla vera (89,4%)">
+</picture></p>
+<p align="center"><sub>Registrazione del terminale: la catena di hash viene verificata offline e il numero principale è letto dal file dei risultati sigillato (<code>assets/demo/verify-*.tape</code>, registrato con vhs; il testo del terminale è in inglese).</sub></p>
 
 ## L'articolo
 
@@ -120,6 +136,7 @@ data/            mandatos.csv (anonymized tenures), mascara_indice.csv, parametr
 data/congelado/  21 outputs of the origin study with pinned sha256
 data/origem/     hash chains of the origin study (pilot, analysis, preregistration)
 docs/paper/      the paper in four editions (PDF and DOCX)
+assets/         README pictures drawn by code (brand/) and terminal recordings (demo/); outside the seal
 docs/            algorithm.md (formal specification of the test and the mechanism) and the log of the
                  full run (byte-for-byte equality)
 locales/         figure and table labels in pt-BR, en, es and it

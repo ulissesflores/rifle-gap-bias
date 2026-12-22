@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-he-light.svg">
+  <img src="assets/brand/banner-he-dark.svg" width="100%" alt="נתונים חסרים בהחלפת ראש עיר גורמים למבחן לומר שראש העיר משנה: 89.4% מהמאגרים דוחים השערת אפס נכונה בפאנל של 5,468 עיריות">
+</picture>
+
 # האם ראש העיר משפר את העיר מעבר למקרה? נתון חסר בחילופי ראש העיר גורם למבחן לומר כן
 
 **בפאנל גדול, תקופה חסרה אחת סמוך לחילופי ראש עיר, ברשויות מקומיות רבות, מספיקה כדי שמבחן ההסקה באמצעות רנדומיזציה
@@ -22,6 +27,17 @@
 > השערת האפס הנכונה ב-**76.6%** ממערכי הנתונים שבהם הפער נמצא בתקופה 9, וב-**89.4%** כאשר הפער סמוך לחילופי ראש עיר,
 > בפאנל של 5,468 רשויות מקומיות בברזיל. עם 50 רשויות מקומיות, אותו פער נותן 6.8% עד 8.2%. האפשרות `nostitch` של
 > החבילה עצמה מבטלת את הניפוח הזה (1.2% עד 2.0% בפאנל המלא).
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-he-light.svg">
+  <img src="assets/brand/cards-he-dark.svg" width="100%" alt="שיעור המאגרים הדוחים השערת אפס נכונה כשהפער לצד החלפת ראש עיר: 6.8% עם 50 עיריות, 35.2% עם 1,000, 89.4% עם 5,468; עם האפשרות nostitch, 1.2%">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/verify-light.gif">
+  <img src="assets/demo/verify-dark.gif" width="100%" alt="מסוף: scripts/verify_chain.py מדפיס CHAIN INTACT עם ראש השרשרת, ואחר כך 447 מתוך 500 מאגרים דוחים השערת אפס נכונה (89.4%)">
+</picture></p>
+<p align="center"><sub>הקלטת מסוף: שרשרת הגיבוב מאומתת ללא חיבור לרשת, והמספר המרכזי נקרא מקובץ התוצאות החתום (<code>assets/demo/verify-*.tape</code>, הוקלט עם vhs; הטקסט במסוף באנגלית).</sub></p>
 
 ## המאמר
 
@@ -127,6 +143,7 @@ data/            mandatos.csv (anonymized tenures), mascara_indice.csv, parametr
 data/congelado/  21 outputs of the origin study with pinned sha256
 data/origem/     hash chains of the origin study (pilot, analysis, preregistration)
 docs/paper/      the paper in four editions (PDF and DOCX)
+assets/         README pictures drawn by code (brand/) and terminal recordings (demo/); outside the seal
 docs/            algorithm.md (formal specification of the test and the mechanism) and the log of the
                  full run (byte-for-byte equality)
 locales/         figure and table labels in pt-BR, en, es and it

@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-pt-BR-light.svg">
+  <img src="assets/brand/banner-pt-BR-dark.svg" width="100%" alt="Dado faltando na troca de prefeito faz o teste dizer que o prefeito importa: 89,4% das bases rejeitam um nulo verdadeiro no painel de 5.468 municípios">
+</picture>
+
 # O prefeito melhora a cidade além do acaso? Dado faltando na troca de prefeito faz o teste dizer que sim
 
 **Em um painel grande, um período faltando junto a uma troca de prefeito, em muitos municípios, basta para que o teste
@@ -20,6 +25,17 @@ de inferência por aleatorização para efeitos de líder (RIFLE) de Berry e Fow
 > do pacote rejeita o nulo verdadeiro em **76,6%** das bases com a lacuna no período 9 e em **89,4%** com a lacuna
 > junto a uma troca de prefeito, no painel de 5.468 municípios brasileiros. Com 50 municípios, a mesma lacuna dá de
 > 6,8% a 8,2%. A própria opção `nostitch` do pacote remove essa inflação (de 1,2% a 2,0% no painel completo).
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-pt-BR-light.svg">
+  <img src="assets/brand/cards-pt-BR-dark.svg" width="100%" alt="Parcela das bases que rejeitam um nulo verdadeiro com a lacuna junto a uma troca de prefeito: 6,8% com 50 municípios, 35,2% com 1.000, 89,4% com 5.468; com a opção nostitch, 1,2%">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/verify-light.gif">
+  <img src="assets/demo/verify-dark.gif" width="100%" alt="Terminal: scripts/verify_chain.py imprime CHAIN INTACT com a cabeça da cadeia e depois 447 de 500 bases rejeitam um nulo verdadeiro (89,4%)">
+</picture></p>
+<p align="center"><sub>Gravação do terminal: a cadeia de hashes é verificada offline e o número principal é lido do arquivo de resultados selado (<code>assets/demo/verify-*.tape</code>, gravado com vhs; o texto do terminal está em inglês).</sub></p>
 
 ## O artigo
 
@@ -119,6 +135,7 @@ data/            mandatos.csv (anonymized tenures), mascara_indice.csv, parametr
 data/congelado/  21 outputs of the origin study with pinned sha256
 data/origem/     hash chains of the origin study (pilot, analysis, preregistration)
 docs/paper/      the paper in four editions (PDF and DOCX)
+assets/         README pictures drawn by code (brand/) and terminal recordings (demo/); outside the seal
 docs/            algorithm.md (formal specification of the test and the mechanism) and the log of the
                  full run (byte-for-byte equality)
 locales/         figure and table labels in pt-BR, en, es and it

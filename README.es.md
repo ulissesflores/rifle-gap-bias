@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-es-light.svg">
+  <img src="assets/brand/banner-es-dark.svg" width="100%" alt="Datos faltantes en el cambio de alcalde hacen que la prueba diga que importa: el 89,4% de las bases rechazan una nula verdadera en el panel de 5.468 municipios">
+</picture>
+
 # ¿El alcalde mejora la ciudad más allá del azar? Un dato faltante en el cambio de alcalde hace que la prueba diga que sí
 
 **En un panel grande, un período faltante junto a un cambio de alcalde, en muchos municipios, basta para que la prueba
@@ -21,6 +26,17 @@ de inferencia por aleatorización para efectos del líder (RIFLE) de Berry y Fow
 > en el **89,4%** con la laguna junto a un cambio de alcalde, en el panel de 5.468 municipios brasileños. Con 50
 > municipios, la misma laguna da del 6,8% al 8,2%. La propia opción `nostitch` del paquete elimina esta inflación (del
 > 1,2% al 2,0% en el panel completo).
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-es-light.svg">
+  <img src="assets/brand/cards-es-dark.svg" width="100%" alt="Proporción de bases que rechazan una nula verdadera con la laguna junto a un cambio de alcalde: 6,8% con 50 municipios, 35,2% con 1.000, 89,4% con 5.468; con la opción nostitch, 1,2%">
+</picture>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/demo/verify-light.gif">
+  <img src="assets/demo/verify-dark.gif" width="100%" alt="Terminal: scripts/verify_chain.py imprime CHAIN INTACT con la cabeza de la cadena y luego 447 de 500 bases rechazan una nula verdadera (89,4%)">
+</picture></p>
+<p align="center"><sub>Grabación del terminal: la cadena de hashes se verifica sin conexión y el número principal se lee del archivo de resultados sellado (<code>assets/demo/verify-*.tape</code>, grabado con vhs; el texto del terminal está en inglés).</sub></p>
 
 ## El artículo
 
@@ -120,6 +136,7 @@ data/            mandatos.csv (anonymized tenures), mascara_indice.csv, parametr
 data/congelado/  21 outputs of the origin study with pinned sha256
 data/origem/     hash chains of the origin study (pilot, analysis, preregistration)
 docs/paper/      the paper in four editions (PDF and DOCX)
+assets/         README pictures drawn by code (brand/) and terminal recordings (demo/); outside the seal
 docs/            algorithm.md (formal specification of the test and the mechanism) and the log of the
                  full run (byte-for-byte equality)
 locales/         figure and table labels in pt-BR, en, es and it
