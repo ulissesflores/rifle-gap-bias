@@ -31,7 +31,7 @@ interrogate .
 
 1. **כל מספר שפורסם מאומת באמצעות בדיקה.** אם מספר משתנה, שנו את הבדיקה והסבירו את הסיבה ב-pull request.
 2. **לעולם אל תערכו קובץ קפוא.** קפואים: `data/PREREGISTRATION.md`, `data/congelado/`, `data/origem/`, `data/mandatos.csv`, `data/mascara_indice.csv`, `data/parametros.json`, `output/`, `docs/paper/`, `runs/`, `requirements.lock`, `code/`, `scripts/`, `tests/`, `stata/`, `run_all.py`, `configs/stages.json`. יש לפרסם כל תיקון בהודעת תיקון מתוארכת (erratum) או בגרסה חדשה, בלי לשנות את המקור.
-3. **בדקו את החותם לפני השינוי ואחריו** באמצעות `python scripts/verify_chain.py` (the exit code is the number of mismatches; it must stay 0). הקבצים שמופיעים כקפואים נמצאים תחת החותם; התיקייה `.github/` וקובצי הקהילה נמצאים מחוץ לו; אם קובץ חתום חייב להשתנות, ציינו זאת ב-pull request, כי הדבר מחייב חותם חדש וגרסה חדשה.
+3. **בדקו את החותם לפני השינוי ואחריו** באמצעות `python scripts/verify_chain.py` (קוד היציאה הוא מספר אי־ההתאמות; הוא חייב להישאר 0). הקבצים שמופיעים כקפואים נמצאים תחת החותם; התיקייה `.github/` וקובצי הקהילה נמצאים מחוץ לו; אם קובץ חתום חייב להשתנות, ציינו זאת ב-pull request, כי הדבר מחייב חותם חדש וגרסה חדשה.
 4. **אין מידע פרטי.** אין נתיבים אישיים, אסימונים (tokens) או כתובות דוא"ל פרטיות; החריג היחיד הוא המטא-נתונים הציבוריים של המחבר.
 
 ## מה מתקבל בברכה

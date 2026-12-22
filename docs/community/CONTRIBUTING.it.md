@@ -31,7 +31,7 @@ interrogate .
 
 1. **Ogni numero pubblicato è verificato da un test.** Se un numero cambia, cambia il test e spiega il motivo nella pull request.
 2. **Non modificare mai un file congelato.** Congelati: `data/PREREGISTRATION.md`, `data/congelado/`, `data/origem/`, `data/mandatos.csv`, `data/mascara_indice.csv`, `data/parametros.json`, `output/`, `docs/paper/`, `runs/`, `requirements.lock`, `code/`, `scripts/`, `tests/`, `stata/`, `run_all.py`, `configs/stages.json`. Pubblica ogni correzione in un'errata corrige datata o in una nuova versione, senza modificare l'originale.
-3. **Controlla il sigillo prima e dopo la tua modifica** con `python scripts/verify_chain.py` (the exit code is the number of mismatches; it must stay 0). I file elencati come congelati sono sotto il sigillo; `.github/` e i file della comunità ne restano fuori; se un file sigillato deve cambiare, dillo nella pull request, perché richiede un nuovo sigillo e una nuova versione.
+3. **Controlla il sigillo prima e dopo la tua modifica** con `python scripts/verify_chain.py` (il codice di uscita è il numero di discrepanze; deve restare 0). I file elencati come congelati sono sotto il sigillo; `.github/` e i file della comunità ne restano fuori; se un file sigillato deve cambiare, dillo nella pull request, perché richiede un nuovo sigillo e una nuova versione.
 4. **Nessun dato privato.** Nessun percorso personale, token o indirizzo e-mail privato; l'unica eccezione sono i metadati pubblici dell'autore.
 
 ## Contributi graditi

@@ -31,7 +31,7 @@ interrogate .
 
 1. **Cada número publicado se verifica mediante una prueba.** Si un número cambia, cambia la prueba y explica el motivo en el pull request.
 2. **Nunca edites un archivo congelado.** Congelados: `data/PREREGISTRATION.md`, `data/congelado/`, `data/origem/`, `data/mandatos.csv`, `data/mascara_indice.csv`, `data/parametros.json`, `output/`, `docs/paper/`, `runs/`, `requirements.lock`, `code/`, `scripts/`, `tests/`, `stata/`, `run_all.py`, `configs/stages.json`. Publica cualquier corrección en una fe de erratas con fecha o en una nueva versión, sin modificar el original.
-3. **Comprueba el sello antes y después de tu cambio** con `python scripts/verify_chain.py` (the exit code is the number of mismatches; it must stay 0). Los archivos listados como congelados están bajo el sello; `.github/` y los archivos de la comunidad quedan fuera de él; si un archivo sellado debe cambiar, dilo en el pull request, porque exige un sello nuevo y una versión nueva.
+3. **Comprueba el sello antes y después de tu cambio** con `python scripts/verify_chain.py` (el código de salida es el número de discrepancias; debe seguir siendo 0). Los archivos listados como congelados están bajo el sello; `.github/` y los archivos de la comunidad quedan fuera de él; si un archivo sellado debe cambiar, dilo en el pull request, porque exige un sello nuevo y una versión nueva.
 4. **Ningún dato privado.** Ninguna ruta personal, token ni correo electrónico privado; la única excepción son los metadatos públicos del autor.
 
 ## Contribuciones bienvenidas
