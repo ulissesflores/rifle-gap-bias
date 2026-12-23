@@ -6,9 +6,9 @@ abstract: >-
   the official code of the rifle package (Berry and Fowler) and on the real tenure structure of
   5,468 Brazilian municipalities (2005-2024), the size of the randomization inference test for
   leader effects when one period is missing in the middle of the series. Under modest serial
-  correlation, the default gap stitching takes rejection under the null to 76.6% (gap in period 9)
-  and 89.4% (gap next to a change of mayor) in the full panel; the package's own nostitch option
-  removes this inflation. It carries the code, the anonymized panel, the frozen outputs with sha256,
+  correlation, the default gap stitching takes rejection of a true null by the 5% test to 76.6% (gap
+  in period 9) and 89.4% (gap next to a change of mayor) in the full panel, and to 34.8% with the
+  missing-data pattern of a real index; the package's own nostitch option removes this inflation. It carries the code, the anonymized panel, the frozen outputs with sha256,
   the tests that lock every number of the paper, the provenance chain, figures and Table 1 in four
   languages, and the paper in Portuguese (original), English, Spanish and Italian.
 type: software

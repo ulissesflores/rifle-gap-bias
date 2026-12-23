@@ -2,13 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-it-light.svg">
-  <img src="assets/brand/banner-it-dark.svg" width="100%" alt="Dati mancanti al cambio di sindaco fanno dire al test che il sindaco conta: l'89,4% delle basi rifiuta un'ipotesi nulla vera nel panel di 5.468 comuni">
+  <img src="assets/brand/banner-it-dark.svg" width="100%" alt="Dati mancanti al cambio di sindaco fanno dire al test che il sindaco conta: l'89,4% delle basi rifiuta un'ipotesi nulla vera al livello del 5%, con correlazione seriale di 0,217, nel panel di 5.468 comuni">
 </picture>
 
 # Il sindaco migliora la città oltre il caso? Un dato mancante al cambio di sindaco fa dire sì al test
 
-**In un panel ampio, un periodo mancante accanto a un cambio di sindaco, in molti comuni, basta perché il test di
-inferenza per randomizzazione per gli effetti del leader (RIFLE) di Berry e Fowler rilevi un effetto del leader che non esiste.**
+**Quando l'esito ha correlazione seriale, un periodo mancante accanto a un cambio di sindaco fa sì che il test di
+inferenza per randomizzazione per gli effetti del leader (RIFLE) di Berry e Fowler rifiuti molto più del 5% nominale, in
+un panel ampio in cui nessun sindaco conta.**
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Italiano** · [עברית](README.he.md)
 
@@ -22,15 +23,16 @@ inferenza per randomizzazione per gli effetti del leader (RIFLE) di Berry e Fowl
 </div>
 
 > [!IMPORTANT]
-> **Risultato.** Con rumore autoregressivo di coefficiente 0,217 e nessun effetto del sindaco, l'unione delle lacune
-> predefinita del pacchetto rifiuta l'ipotesi nulla vera nel **76,6%** delle basi con la lacuna nel periodo 9 e
-> nell'**89,4%** con la lacuna accanto a un cambio di sindaco, nel panel di 5.468 comuni brasiliani. Con 50 comuni, la
-> stessa lacuna dà dal 6,8% all'8,2%. L'opzione `nostitch` del pacchetto stesso elimina questa inflazione (dall'1,2% al
-> 2,0% nel panel completo).
+> **Risultato.** In dati simulati senza effetto del sindaco e con correlazione seriale di 0,217, il test al 5% ha
+> rifiutato l'ipotesi nulla vera nell'**89,4%** delle basi quando mancava un periodo accanto a un cambio di sindaco, nel
+> panel di 5.468 comuni brasiliani. Con esito simulato e lo schema di dati mancanti di un indice reale, nei 1.854 comuni
+> con una lacuna all'interno della serie, ha rifiutato nel **34,8%**. L'opzione `nostitch`, del pacchetto stesso, ha
+> portato entrambi i casi sotto il 5%. Tutto è stato misurato in una traduzione del pacchetto in Python, non ancora
+> confrontata con quello ufficiale in Stata.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-it-light.svg">
-  <img src="assets/brand/cards-it-dark.svg" width="100%" alt="Quota di basi che rifiutano un'ipotesi nulla vera con la lacuna accanto a un cambio di sindaco: 6,8% con 50 comuni, 35,2% con 1.000, 89,4% con 5.468; con l'opzione nostitch, 1,2%">
+  <img src="assets/brand/cards-it-dark.svg" width="100%" alt="Quota di basi che rifiutano un'ipotesi nulla vera al livello del 5%, con correlazione seriale di 0,217 e la lacuna accanto a un cambio di sindaco: 6,8% con 50 comuni, 35,2% con 1.000, 89,4% con 5.468; con l'opzione nostitch, 1,2%">
 </picture>
 
 <p align="center"><picture>
@@ -68,6 +70,7 @@ Ogni edizione ha le proprie figure e la Tabella 1 nella propria lingua. I lettor
 | Test studiato | RIFLE (Berry & Fowler, 2021), pacchetto Stata `rifle` (SSC S458461), percorso predefinito |
 | Struttura | mandati reali di 5.468 comuni, dieci mezzi mandati dal 2005 al 2024 |
 | Esito | sintetico: AR(1) gaussiano, ρ = 0,217 (calibrato sull'indice dello studio di origine) |
+| Livello nominale | 5%: un test della dimensione giusta rifiuta un'ipotesi nulla vera nel 5% delle basi |
 | Celle | 500 basi e 1.000 permutazioni ciascuna; intervalli esatti di Clopper-Pearson |
 
 ## Avvio rapido
@@ -95,8 +98,15 @@ Output atteso del percorso leggero (il `chain_head` è quello dell'esecuzione si
 | Lacuna accanto a un cambio di sindaco, cucita | 6,8% | 35,2% | 89,4% |
 | Lacuna nel periodo 9, cucita | 8,2% | 26,2% | 76,6% |
 | Lacuna interna casuale, cucita | 7,8% | 14,4% | 34,6% |
+| Lacuna accanto a un cambio di sindaco, `nostitch` | — | — | 1,2% |
 | Lacuna nel periodo 9, `nostitch` | — | 4,6% | 1,6% |
+| Lacuna casuale, due o più sindaci per blocco, `nostitch` | — | 6,2% (869 comuni) | — |
 | Nessuna lacuna | — | 2,2% | 0,2% |
+
+Tutte le celle qui sopra hanno correlazione seriale di 0,217. Senza di essa, la lacuna nel periodo 9 dà il 6,4% con
+1.000 comuni (intervallo al 95% da 4,42 a 8,92), compatibile con il 5%. Con lo schema di dati mancanti dell'indice dello
+studio di origine, nei 1.854 comuni con una lacuna interna, l'unione dà il 34,8% e `nostitch` il 3,6%. Nel panel
+completo `nostitch` è conservativo: rifiuta meno del 5%, anche se più dello 0,2% senza lacune.
 
 ![Figura 2](output/figures/fig2_escala.it.png)
 
@@ -109,6 +119,7 @@ La Tabella 1 completa, con il numero effettivo di comuni e di osservazioni in og
 |---|---|
 | L'unione predefinita gonfia l'ampiezza del test quando la lacuna separa sindaci diversi, in presenza di correlazione seriale, e più nei panel ampi esaminati | Che un qualsiasi risultato pubblicato da Berry e Fowler sia errato |
 | `nostitch` elimina questa inflazione nelle celle testate, con potenza simile a quella del controllo dove è stata misurata | Che `nostitch` sia una garanzia universale, o che preservi la potenza in ogni posizione della lacuna |
+| Questi tassi valgono per una traduzione in Python del percorso predefinito del pacchetto | Che il pacchetto ufficiale in Stata sia stato eseguito: lo script di confronto in `stata/` non è stato provato |
 | La quota di lacune accanto a un cambio di leader è una diagnosi utile | Che sia una regola sufficiente; o che la relazione con N sia isolata dalla composizione del panel |
 
 **Congelato, non rieseguito qui:** il motore di simulazione dello studio di origine stesso, il vecchio pilota e
@@ -155,6 +166,8 @@ tests/           tests that lock the published numbers
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6034--7765-a6ce39)](https://orcid.org/0000-0002-6034-7765)
 [![Website](https://img.shields.io/badge/website-ulissesflores.com-black)](https://ulissesflores.com)
 [![Lattes](https://img.shields.io/badge/Lattes-6905246706890561-blue)](http://lattes.cnpq.br/6905246706890561)
+
+[Pagina del progetto](https://ulissesflores.com/it/repositorios/rifle-gap-bias)
 
 ## Citazione
 

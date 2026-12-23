@@ -2,13 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-es-light.svg">
-  <img src="assets/brand/banner-es-dark.svg" width="100%" alt="Datos faltantes en el cambio de alcalde hacen que la prueba diga que importa: el 89,4% de las bases rechazan una nula verdadera en el panel de 5.468 municipios">
+  <img src="assets/brand/banner-es-dark.svg" width="100%" alt="Datos faltantes en el cambio de alcalde hacen que la prueba diga que importa: el 89,4% de las bases rechazan una nula verdadera al nivel del 5%, con correlación serial de 0,217, en el panel de 5.468 municipios">
 </picture>
 
 # ¿El alcalde mejora la ciudad más allá del azar? Un dato faltante en el cambio de alcalde hace que la prueba diga que sí
 
-**En un panel grande, un período faltante junto a un cambio de alcalde, en muchos municipios, basta para que la prueba
-de inferencia por aleatorización para efectos del líder (RIFLE) de Berry y Fowler detecte un efecto del líder que no existe.**
+**Cuando el resultado tiene correlación serial, un período faltante junto a un cambio de alcalde hace que la prueba de
+inferencia por aleatorización para efectos del líder (RIFLE) de Berry y Fowler rechace mucho más que su 5% nominal, en
+un panel grande donde ningún alcalde importa.**
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · **Español** · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -22,15 +23,16 @@ de inferencia por aleatorización para efectos del líder (RIFLE) de Berry y Fow
 </div>
 
 > [!IMPORTANT]
-> **Hallazgo.** Con ruido autorregresivo de coeficiente 0,217 y ningún efecto del alcalde, la unión de lagunas por
-> defecto del paquete rechaza la hipótesis nula verdadera en el **76,6%** de las bases con la laguna en el período 9 y
-> en el **89,4%** con la laguna junto a un cambio de alcalde, en el panel de 5.468 municipios brasileños. Con 50
-> municipios, la misma laguna da del 6,8% al 8,2%. La propia opción `nostitch` del paquete elimina esta inflación (del
-> 1,2% al 2,0% en el panel completo).
+> **Hallazgo.** En datos simulados sin efecto del alcalde y con correlación serial de 0,217, la prueba al 5% rechazó la
+> hipótesis nula verdadera en el **89,4%** de las bases cuando faltaba un período junto a un cambio de alcalde, en el
+> panel de 5.468 municipios brasileños. Con un resultado simulado y el patrón de datos faltantes de un índice real, en
+> los 1.854 municipios con una laguna dentro de la serie, rechazó en el **34,8%**. La opción `nostitch`, del propio
+> paquete, llevó ambos casos a menos del 5%. Todo se midió en una traducción del paquete a Python, aún no comparada con
+> el oficial en Stata.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-es-light.svg">
-  <img src="assets/brand/cards-es-dark.svg" width="100%" alt="Proporción de bases que rechazan una nula verdadera con la laguna junto a un cambio de alcalde: 6,8% con 50 municipios, 35,2% con 1.000, 89,4% con 5.468; con la opción nostitch, 1,2%">
+  <img src="assets/brand/cards-es-dark.svg" width="100%" alt="Proporción de bases que rechazan una nula verdadera al nivel del 5%, con correlación serial de 0,217 y la laguna junto a un cambio de alcalde: 6,8% con 50 municipios, 35,2% con 1.000, 89,4% con 5.468; con la opción nostitch, 1,2%">
 </picture>
 
 <p align="center"><picture>
@@ -68,6 +70,7 @@ Cada edición trae sus figuras y la Tabla 1 en su propio idioma. Los lectores de
 | Prueba estudiada | RIFLE (Berry & Fowler, 2021), paquete de Stata `rifle` (SSC S458461), camino por defecto |
 | Estructura | mandatos reales de 5.468 municipios, diez medios mandatos de 2005 a 2024 |
 | Variable de resultado | sintética: AR(1) gaussiano, ρ = 0,217 (calibrado en el índice del estudio de origen) |
+| Nivel nominal | 5%: una prueba del tamaño correcto rechaza una hipótesis nula verdadera en el 5% de las bases |
 | Celdas | 500 bases y 1.000 permutaciones cada una; intervalos exactos de Clopper-Pearson |
 
 ## Inicio rápido
@@ -95,8 +98,15 @@ Salida esperada del camino ligero (el `chain_head` es el de la ejecución sellad
 | Laguna junto a un cambio de alcalde, cosida | 6,8% | 35,2% | 89,4% |
 | Laguna en el período 9, cosida | 8,2% | 26,2% | 76,6% |
 | Laguna interior aleatoria, cosida | 7,8% | 14,4% | 34,6% |
+| Laguna junto a un cambio de alcalde, `nostitch` | — | — | 1,2% |
 | Laguna en el período 9, `nostitch` | — | 4,6% | 1,6% |
+| Laguna aleatoria, dos o más alcaldes por bloque, `nostitch` | — | 6,2% (869 municipios) | — |
 | Sin laguna | — | 2,2% | 0,2% |
+
+Todas las celdas de arriba tienen correlación serial de 0,217. Sin ella, la laguna en el período 9 da el 6,4% con 1.000
+municipios (intervalo del 95% de 4,42 a 8,92), compatible con el 5%. Con el patrón de datos faltantes del índice del
+estudio de origen, en los 1.854 municipios con laguna interior, la unión da el 34,8% y `nostitch`, el 3,6%. En el panel
+completo, `nostitch` es conservador: rechaza menos del 5%, aunque más que el 0,2% sin laguna.
 
 ![Figura 2](output/figures/fig2_escala.es.png)
 
@@ -109,6 +119,7 @@ La Tabla 1 completa, con el número efectivo de municipios y de observaciones en
 |---|---|
 | La unión por defecto infla el tamaño de la prueba cuando la laguna separa alcaldes distintos, bajo correlación serial, y más en los paneles grandes examinados | Que algún resultado publicado de Berry y Fowler sea erróneo |
 | `nostitch` elimina esta inflación en las celdas probadas, con una potencia similar a la del control donde se midió | Que `nostitch` sea una garantía universal, o que preserve la potencia en toda posición de la laguna |
+| Estas tasas valen para una traducción a Python del camino por defecto del paquete | Que se ejecutó el paquete oficial en Stata: el guion de comparación en `stata/` no se ha probado |
 | La proporción de lagunas junto a un cambio de líder es un diagnóstico útil | Que sea una regla suficiente; o que la relación con N esté aislada de la composición del panel |
 
 **Congelado, no se vuelve a ejecutar aquí:** el propio motor de simulación del estudio de origen, el piloto antiguo y
@@ -155,6 +166,8 @@ tests/           tests that lock the published numbers
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6034--7765-a6ce39)](https://orcid.org/0000-0002-6034-7765)
 [![Website](https://img.shields.io/badge/website-ulissesflores.com-black)](https://ulissesflores.com)
 [![Lattes](https://img.shields.io/badge/Lattes-6905246706890561-blue)](http://lattes.cnpq.br/6905246706890561)
+
+[Página del proyecto](https://ulissesflores.com/es/repositorios/rifle-gap-bias)
 
 ## Cita
 

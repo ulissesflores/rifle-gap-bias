@@ -830,6 +830,103 @@ z
      <use xlink:href="#DejaVuSans-53a" transform="translate(795.84375 0)"/>
      <use xlink:href="#DejaVuSans-540" transform="translate(858.296875 0)"/>
     </g>
+    <!-- רמה נומינלית: 5%. -->
+    <g style="fill: #e6edf3" transform="translate(1121.410156 242.231797) scale(0.13 -0.13)">
+     <defs>
+      <path id="DejaVuSans-8" d="M 4653 2053 
+Q 4381 2053 4226 1822 
+Q 4072 1591 4072 1178 
+Q 4072 772 4226 539 
+Q 4381 306 4653 306 
+Q 4919 306 5073 539 
+Q 5228 772 5228 1178 
+Q 5228 1588 5073 1820 
+Q 4919 2053 4653 2053 
+z
+M 4653 2450 
+Q 5147 2450 5437 2106 
+Q 5728 1763 5728 1178 
+Q 5728 594 5436 251 
+Q 5144 -91 4653 -91 
+Q 4153 -91 3862 251 
+Q 3572 594 3572 1178 
+Q 3572 1766 3864 2108 
+Q 4156 2450 4653 2450 
+z
+M 1428 4353 
+Q 1159 4353 1004 4120 
+Q 850 3888 850 3481 
+Q 850 3069 1003 2837 
+Q 1156 2606 1428 2606 
+Q 1700 2606 1854 2837 
+Q 2009 3069 2009 3481 
+Q 2009 3884 1853 4118 
+Q 1697 4353 1428 4353 
+z
+M 4250 4750 
+L 4750 4750 
+L 1831 -91 
+L 1331 -91 
+L 4250 4750 
+z
+M 1428 4750 
+Q 1922 4750 2215 4408 
+Q 2509 4066 2509 3481 
+Q 2509 2891 2217 2550 
+Q 1925 2209 1428 2209 
+Q 931 2209 642 2551 
+Q 353 2894 353 3481 
+Q 353 4063 643 4406 
+Q 934 4750 1428 4750 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-1d" d="M 750 794 
+L 1409 794 
+L 1409 0 
+L 750 0 
+L 750 794 
+z
+M 750 3309 
+L 1409 3309 
+L 1409 2516 
+L 750 2516 
+L 750 3309 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-536" d="M 1394 447 
+L 1394 2322 
+Q 1394 2706 1237 2879 
+Q 1081 3053 750 3053 
+L 356 3053 
+L 356 3500 
+L 750 3500 
+Q 1391 3500 1683 3223 
+Q 1975 2947 1975 2256 
+L 1975 0 
+L 275 0 
+L 275 447 
+L 1394 447 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#DejaVuSans-11"/>
+     <use xlink:href="#DejaVuSans-18" transform="translate(31.78125 0)"/>
+     <use xlink:href="#DejaVuSans-8" transform="translate(95.40625 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(190.421875 0)"/>
+     <use xlink:href="#DejaVuSans-1d" transform="translate(222.203125 0)"/>
+     <use xlink:href="#DejaVuSans-540" transform="translate(255.890625 0)"/>
+     <use xlink:href="#DejaVuSans-52f" transform="translate(321.609375 0)"/>
+     <use xlink:href="#DejaVuSans-532" transform="translate(343.96875 0)"/>
+     <use xlink:href="#DejaVuSans-536" transform="translate(400.8125 0)"/>
+     <use xlink:href="#DejaVuSans-52f" transform="translate(440.859375 0)"/>
+     <use xlink:href="#DejaVuSans-534" transform="translate(463.21875 0)"/>
+     <use xlink:href="#DejaVuSans-52b" transform="translate(531.140625 0)"/>
+     <use xlink:href="#DejaVuSans-536" transform="translate(558.390625 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(598.4375 0)"/>
+     <use xlink:href="#DejaVuSans-52a" transform="translate(630.21875 0)"/>
+     <use xlink:href="#DejaVuSans-534" transform="translate(695.546875 0)"/>
+     <use xlink:href="#DejaVuSans-53e" transform="translate(763.46875 0)"/>
+    </g>
    </g>
    <g id="text_4">
     <!-- 1,000 עיריות -->
@@ -1013,21 +1110,6 @@ L 372 3500
 L 672 3500 
 Q 1363 3500 1680 3119 
 Q 1997 2738 1997 1894 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSans-536" d="M 1394 447 
-L 1394 2322 
-Q 1394 2706 1237 2879 
-Q 1081 3053 750 3053 
-L 356 3053 
-L 356 3500 
-L 750 3500 
-Q 1391 3500 1683 3223 
-Q 1975 2947 1975 2256 
-L 1975 0 
-L 275 0 
-L 275 447 
-L 1394 447 
 z
 " transform="scale(0.015625)"/>
      </defs>
@@ -1221,19 +1303,6 @@ z
     <!-- הפאנל הברזילאי המלא: -->
     <g style="fill: #e6edf3" transform="translate(474.317344 205.838906) scale(0.13 -0.13)">
      <defs>
-      <path id="DejaVuSans-1d" d="M 750 794 
-L 1409 794 
-L 1409 0 
-L 750 0 
-L 750 794 
-z
-M 750 3309 
-L 1409 3309 
-L 1409 2516 
-L 750 2516 
-L 750 3309 
-z
-" transform="scale(0.015625)"/>
       <path id="DejaVuSans-52c" d="M 1941 3500 
 L 1941 3053 
 L 1691 3053 

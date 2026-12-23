@@ -89,6 +89,7 @@ def numbers(lang):
         "sub": {
             "n": localize(f"{cell[5468]['N']:,}", lang),
             "bases": cell[5468]["bases"],
+            "rho": localize(f"{r['ado_escala']['rho']:.3f}", lang),
             "perm": localize(f"{r['escala_motor']['permutacoes']:,}", lang),
         },
         "cards": [pct(cell[50]), pct(cell[1000]), pct(cell[5468]), pct(nostitch)],
@@ -122,11 +123,14 @@ LANGS = {
         "rtl": False,
         "kicker": "REPLICATION PACKAGE · RIFLE TEST, BERRY AND FOWLER",
         "title": ("Missing data at a change of mayor", "makes the test say the mayor matters"),
-        "thesis": "One gap next to a change of mayor is enough to reject a null that is true.",
+        "thesis": "Serial correlation of {rho}: a 5% test rejects far more than 5% of true nulls.",
         "sub": "Panel of {n} municipalities · {bases} datasets per cell · {perm} permutations each",
         "hero": "of datasets reject a true null:\ngap next to a change of mayor,\ndefault stitching",
         "cards": (
-            ("50 MUNICIPALITIES", "Gap next to a change of\nmayor, default stitching."),
+            (
+                "50 MUNICIPALITIES",
+                "Gap next to a change of\nmayor, default stitching.\nNominal level: 5%.",
+            ),
             ("1,000 MUNICIPALITIES", "The same gap and the same\ndefault, in a larger panel."),
             ("5,468 MUNICIPALITIES", "The full Brazilian panel:\nthe test rejects most nulls."),
             ("5,468, OPTION NOSTITCH", "Same gap, the package's own\noption nostitch."),
@@ -137,11 +141,14 @@ LANGS = {
         "rtl": False,
         "kicker": "PACOTE DE REPLICAÇÃO · TESTE RIFLE, BERRY E FOWLER",
         "title": ("Dado faltando na troca de prefeito", "faz o teste dizer que o prefeito importa"),
-        "thesis": "Uma lacuna junto a uma troca de prefeito basta para rejeitar uma hipótese nula verdadeira.",
+        "thesis": "Correlação serial de {rho}: um teste a 5% rejeita muito mais que 5% das nulas.",
         "sub": "Painel de {n} municípios · {bases} bases por célula · {perm} permutações cada",
         "hero": "das bases rejeitam uma hipótese\nnula verdadeira: lacuna junto a\numa troca de prefeito, junção padrão",
         "cards": (
-            ("50 MUNICÍPIOS", "Lacuna junto a uma troca de\nprefeito, junção padrão."),
+            (
+                "50 MUNICÍPIOS",
+                "Lacuna junto a uma troca de\nprefeito, junção padrão.\nNível nominal: 5%.",
+            ),
             ("1.000 MUNICÍPIOS", "A mesma lacuna e o mesmo\npadrão, em um painel maior."),
             (
                 "5.468 MUNICÍPIOS",
@@ -158,11 +165,14 @@ LANGS = {
             "Datos faltantes en el cambio de alcalde",
             "hacen que la prueba diga que importa",
         ),
-        "thesis": "Una laguna junto a un cambio de alcalde basta para rechazar la nula verdadera.",
+        "thesis": "Correlación serial de {rho}: una prueba al 5% rechaza mucho más del 5% de las nulas.",
         "sub": "Panel de {n} municipios · {bases} bases por celda · {perm} permutaciones cada una",
         "hero": "de las bases rechazan una hipótesis\nnula verdadera: laguna junto a un cambio\nde alcalde, unión por defecto",
         "cards": (
-            ("50 MUNICIPIOS", "Laguna junto a un cambio de\nalcalde, unión por defecto."),
+            (
+                "50 MUNICIPIOS",
+                "Laguna junto a un cambio de\nalcalde, unión por defecto.\nNivel nominal: 5%.",
+            ),
             (
                 "1.000 MUNICIPIOS",
                 "La misma laguna y el mismo\nvalor por defecto, en un panel mayor.",
@@ -182,11 +192,14 @@ LANGS = {
         "rtl": False,
         "kicker": "PACCHETTO DI REPLICAZIONE · TEST RIFLE, BERRY E FOWLER",
         "title": ("Dati mancanti al cambio di sindaco", "fanno dire al test che il sindaco conta"),
-        "thesis": "Una lacuna accanto a un cambio di sindaco basta a rifiutare un'ipotesi nulla vera.",
+        "thesis": "Correlazione seriale di {rho}: un test al 5% rifiuta molto più del 5% delle nulle.",
         "sub": "Panel di {n} comuni · {bases} basi per cella · {perm} permutazioni ciascuna",
         "hero": "delle basi rifiuta un'ipotesi nulla\nvera: lacuna accanto a un cambio\ndi sindaco, unione predefinita",
         "cards": (
-            ("50 COMUNI", "Lacuna accanto a un cambio di\nsindaco, unione predefinita."),
+            (
+                "50 COMUNI",
+                "Lacuna accanto a un cambio di\nsindaco, unione predefinita.\nLivello nominale: 5%.",
+            ),
             ("1.000 COMUNI", "La stessa lacuna e la stessa\nimpostazione, in un panel più grande."),
             (
                 "5.468 COMUNI",
@@ -200,11 +213,11 @@ LANGS = {
         "rtl": True,
         "kicker": "חבילת שחזור · מבחן RIFLE, ברי ופאולר",
         "title": ("נתונים חסרים בהחלפת ראש עיר", "גורמים למבחן לומר שראש העיר משנה"),
-        "thesis": "פער אחד לצד החלפת ראש עיר מספיק כדי לדחות השערת אפס נכונה.",
+        "thesis": "מתאם סדרתי של {rho}: מבחן ברמה של 5% דוחה הרבה יותר מ-5% מהשערות האפס הנכונות.",
         "sub": "פאנל של {n} עיריות · {bases} מאגרי נתונים בכל תא · {perm} תמורות בכל אחד",
         "hero": "מהמאגרים דוחים השערת אפס נכונה:\nפער לצד החלפת ראש עיר,\nתפירה כברירת מחדל",
         "cards": (
-            ("50 עיריות", "פער לצד החלפת ראש עיר,\nתפירה כברירת מחדל."),
+            ("50 עיריות", "פער לצד החלפת ראש עיר,\nתפירה כברירת מחדל.\nרמה נומינלית: 5%."),
             ("1,000 עיריות", "אותו פער ואותה ברירת מחדל,\nבפאנל גדול יותר."),
             ("5,468 עיריות", "הפאנל הברזילאי המלא:\nהמבחן דוחה את רוב השערות האפס."),
             ("5,468, האפשרות NOSTITCH", "אותו פער, עם האפשרות\nnostitch של החבילה עצמה."),
@@ -436,7 +449,7 @@ def banner(lang, theme, t, nums):
     bold = {"color": t["ink"], "fontsize": 40, "fontweight": "bold"}
     c.text(64, 206, L["title"][0], maxw=wide, **bold)
     c.text(64, 150, L["title"][1], maxw=wide, **bold)
-    c.text(64, 92, L["thesis"], maxw=wide, color=t["accent"], fontsize=17)
+    c.text(64, 92, L["thesis"].format(**nums["sub"]), maxw=wide, color=t["accent"], fontsize=17)
     c.text(64, 52, L["sub"].format(**nums["sub"]), maxw=wide, color=t["muted"], fontsize=13)
     if hero:
         c.box(930, 52, 286, 216, 10, fc=t["card"], ec=t["line"], lw=1)
