@@ -165,7 +165,7 @@ LANGS = {
             "Datos faltantes en el cambio de alcalde",
             "hacen decir a la prueba que él importa",
         ),
-        "thesis": "Simulación, correlación {rho}, traducción a Python: prueba al 5% rechaza de más en panel grande.",
+        "thesis": "Simulación, correlación {rho}, traducción a Python: una prueba al 5% rechaza de más en un panel grande.",
         "sub": "Panel de {n} municipios · {bases} bases por celda · {perm} permutaciones cada una",
         "hero": "de las bases rechazan una hipótesis\nnula verdadera: laguna junto a un cambio\nde alcalde, unión por defecto",
         "cards": (

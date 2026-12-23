@@ -121,7 +121,7 @@ La Tabla 1 completa, con el número efectivo de municipios y de observaciones en
 | La unión por defecto infla el tamaño de la prueba cuando la laguna separa alcaldes distintos, bajo correlación serial, y más en los paneles grandes examinados | Que algún resultado publicado de Berry y Fowler sea erróneo |
 | `nostitch` elimina esta inflación en las celdas probadas, con una potencia similar a la del control donde se midió | Que `nostitch` sea una garantía universal, o que preserve la potencia en toda posición de la laguna |
 | Estas tasas valen para una traducción a Python del camino por defecto del paquete | Que se ejecutó el paquete oficial en Stata: el guion de comparación en `stata/` no se ha probado |
-| En los tres patrones de laguna probados, el error crece con el número de municipios | Que esta relación esté aislada de la composición del panel |
+| Con la unión por defecto, en los tres patrones de laguna probados, el rechazo es mayor con 1.000 que con 50 municipios, y aún mayor con 5.468 | Que esta relación esté aislada de la composición del panel |
 
 **Congelado, no se vuelve a ejecutar aquí:** el propio motor de simulación del estudio de origen, el piloto antiguo y
 el análisis de los datos reales (dependen de datos con identificadores personales). Véase [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).

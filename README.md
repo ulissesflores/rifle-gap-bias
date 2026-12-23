@@ -120,7 +120,7 @@ The full Table 1, with the effective number of municipalities and observations i
 | Default stitching inflates test size when the gap separates different mayors, under serial correlation, and more so in the large panels examined | That any published result by Berry and Fowler is wrong |
 | `nostitch` removes this inflation in the cells tested, with power similar to the control where it was measured | That `nostitch` is a universal guarantee, or that it preserves power at every gap position |
 | These rates hold for a Python translation of the package's default path | That the official Stata package was run: the comparison script in `stata/` is untested |
-| In the three gap patterns tested, the error grows with the number of municipalities | That this relation is isolated from the composition of the panel |
+| With default stitching, in the three gap patterns tested, rejection is higher with 1,000 than with 50 municipalities, and higher still with 5,468 | That this relation is isolated from the composition of the panel |
 
 **Frozen, not re-run here:** the origin study's own simulation engine, the old pilot and the analysis of the real
 data (they depend on data with personal identifiers). See [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).

@@ -11,7 +11,7 @@ abstract: >-
   municipality misses period 9 and to 89.4% when every municipality misses a period next to a
   change of mayor. With the missing-data pattern of a real index, the rate is 34.8% in the 1,854
   municipalities with an interior gap. The package's own nostitch option removes this inflation in
-  the cells tested. The package carries the code, the anonymized panel, the frozen outputs with
+  the cells tested. This replication package carries the code, the anonymized panel, the frozen outputs with
   sha256, the tests that lock every number of the paper, the provenance chain, figures and Table 1
   in four languages, and the paper in Portuguese (original), English, Spanish and Italian.
 type: software

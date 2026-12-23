@@ -121,7 +121,7 @@ La Tabella 1 completa, con il numero effettivo di comuni e di osservazioni in og
 | L'unione predefinita gonfia l'ampiezza del test quando la lacuna separa sindaci diversi, in presenza di correlazione seriale, e più nei panel ampi esaminati | Che un qualsiasi risultato pubblicato da Berry e Fowler sia errato |
 | `nostitch` elimina questa inflazione nelle celle testate, con potenza simile a quella del controllo dove è stata misurata | Che `nostitch` sia una garanzia universale, o che preservi la potenza in ogni posizione della lacuna |
 | Questi tassi valgono per una traduzione in Python del percorso predefinito del pacchetto | Che il pacchetto ufficiale in Stata sia stato eseguito: lo script di confronto in `stata/` non è stato provato |
-| Nei tre schemi di lacuna provati, l'errore cresce con il numero di comuni | Che questa relazione sia isolata dalla composizione del panel |
+| Con l'unione predefinita, nei tre schemi di lacuna provati, il rifiuto è più alto con 1.000 che con 50 comuni, e ancora più alto con 5.468 | Che questa relazione sia isolata dalla composizione del panel |
 
 **Congelato, non rieseguito qui:** il motore di simulazione dello studio di origine stesso, il vecchio pilota e
 l'analisi dei dati reali (dipendono da dati con identificatori personali). Vedi [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).

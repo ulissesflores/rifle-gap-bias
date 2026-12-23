@@ -120,7 +120,7 @@ A Tabela 1 completa, com o número efetivo de municípios e de observações em 
 | A junção padrão infla o tamanho do teste quando a lacuna separa prefeitos diferentes, sob correlação serial, e mais nos painéis grandes examinados | Que algum resultado publicado de Berry e Fowler esteja errado |
 | `nostitch` remove essa inflação nas células testadas, com poder semelhante ao do controle onde foi medido | Que `nostitch` seja uma garantia universal, ou que preserve o poder em toda posição de lacuna |
 | Estas taxas valem para uma tradução em Python do caminho padrão do pacote | Que o pacote oficial em Stata foi rodado: o roteiro de comparação em `stata/` não foi testado |
-| Nos três padrões de lacuna testados, o erro cresce com o número de municípios | Que essa relação esteja isolada da composição do painel |
+| Com a junção padrão, nos três padrões de lacuna testados, a rejeição é maior com 1.000 do que com 50 municípios, e maior ainda com 5.468 | Que essa relação esteja isolada da composição do painel |
 
 **Congelado, não reexecutado aqui:** o próprio motor de simulação do estudo de origem, o piloto antigo e a análise dos
 dados reais (dependem de dados com identificadores pessoais). Ver [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
