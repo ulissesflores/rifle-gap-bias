@@ -59,9 +59,9 @@ Cada edição traz suas figuras e a Tabela 1 no próprio idioma. Leitores de heb
 2. **Os exemplos de troca de sinal**: a mesma lacuna curta favorece o ajuste real quando separa líderes diferentes que
    não voltam, e pode empurrar o teste para o lado conservador dentro de um mandato ou quando o líder volta
    (Seção 3.2, com enumeração exata).
-3. **Um diagnóstico** para decidir quando usar `nostitch`, que os autores do pacote já oferecem: a posição da lacuna
-   em relação às trocas de líder, a autocorrelação residual e o tamanho do teste sob o nulo com a estrutura
-   real.
+3. **Como decidir quando usar `nostitch`**, que os autores do pacote já oferecem: medir o tamanho do teste sob o nulo com
+   a estrutura real de mandatos e lacunas. A posição da lacuna e a autocorrelação residual ajudam a suspeitar do problema,
+   mas não bastam sozinhas.
 
 ## Visão rápida
 

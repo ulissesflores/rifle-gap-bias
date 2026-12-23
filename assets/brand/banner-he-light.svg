@@ -202,7 +202,7 @@ z
 " clip-path="url(#pba99271e1e)" style="fill: #b42318"/>
    </g>
    <g id="text_1">
-    <!-- חבילת שחזור · מבחן RIFLE, ברי ופאולר -->
+    <!-- ‏חבילת שחזור · מבחן RIFLE, ברי ופאולר -->
     <g style="fill: #5b6b7b" transform="translate(908.4475 57.376953) scale(0.13 -0.13)">
      <defs>
       <path id="DejaVuSans-53e" d="M 3031 1781 
@@ -598,10 +598,11 @@ z
      <use xlink:href="#DejaVuSans-52f" transform="translate(1558.75 0)"/>
      <use xlink:href="#DejaVuSans-527" transform="translate(1581.109375 0)"/>
      <use xlink:href="#DejaVuSans-52d" transform="translate(1638.921875 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(1704.25 0)"/>
     </g>
    </g>
    <g id="text_2">
-    <!-- נתונים חסרים בהחלפת ראש עיר -->
+    <!-- ‏נתונים חסרים בהחלפת ראש עיר -->
     <g style="fill: #0b1b2b" transform="translate(621.775 114) scale(0.4 -0.4)">
      <defs>
       <path id="DejaVuSans-Bold-53e" d="M 3272 1778 
@@ -911,10 +912,11 @@ z
      <use xlink:href="#DejaVuSans-Bold-52b" transform="translate(1337.609375 0)"/>
      <use xlink:href="#DejaVuSans-Bold-540" transform="translate(1371.9375 0)"/>
      <use xlink:href="#DejaVuSans-Bold-536" transform="translate(1440.25 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(1485.5625 0)"/>
     </g>
    </g>
    <g id="text_3">
-    <!-- גורמים למבחן לומר שראש העיר משנה -->
+    <!-- ‏גורמים למבחן לומר שראש העיר משנה -->
     <g style="fill: #0b1b2b" transform="translate(503.69375 170) scale(0.4 -0.4)">
      <defs>
       <path id="DejaVuSans-Bold-534" d="M 275 3500 
@@ -1009,10 +1011,11 @@ z
      <use xlink:href="#DejaVuSans-Bold-53e" transform="translate(1641.5625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-52b" transform="translate(1701.765625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-528" transform="translate(1736.09375 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(1780.765625 0)"/>
     </g>
    </g>
    <g id="text_4">
-    <!-- סימולציה, מתאם 0.217, תרגום ל-Python: מבחן ברמה של 5% דוחה יתר על המידה בפאנל גדול. -->
+    <!-- ‏סימולציה, מתאם 0.217, תרגום ל-Python: מבחן ברמה של 5% דוחה יתר על המידה בפאנל גדול. -->
     <g style="fill: #b42318" transform="translate(505.742656 228) scale(0.17 -0.17)">
      <defs>
       <path id="DejaVuSans-11" d="M 684 794 
@@ -1545,10 +1548,11 @@ z
      <use xlink:href="#DejaVuSans-534" transform="translate(4022.8125 0)"/>
      <use xlink:href="#DejaVuSans-52f" transform="translate(4090.734375 0)"/>
      <use xlink:href="#DejaVuSans-537" transform="translate(4113.09375 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(4177.984375 0)"/>
     </g>
    </g>
    <g id="text_5">
-    <!-- פאנל של 5,468 רשויות · 500 מערכי נתונים בכל תא · 1,000 תמורות בכל אחד -->
+    <!-- ‏פאנל של 5,468 רשויות · 500 מערכי נתונים בכל תא · 1,000 תמורות בכל אחד -->
     <g style="fill: #5b6b7b" transform="translate(776.03125 268) scale(0.13 -0.13)">
      <defs>
       <path id="DejaVuSans-531" d="M 275 3500 
@@ -1736,10 +1740,11 @@ z
      <use xlink:href="#DejaVuSans-536" transform="translate(3215.03125 0)"/>
      <use xlink:href="#DejaVuSans-526" transform="translate(3255.078125 0)"/>
      <use xlink:href="#DejaVuSans-53a" transform="translate(3321.921875 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(3384.375 0)"/>
     </g>
    </g>
    <g id="text_6">
-    <!-- 89.4% -->
+    <!-- ‏89.4% -->
     <g style="fill: #b42318" transform="translate(138.662187 124) scale(0.54 -0.54)">
      <defs>
       <path id="DejaVuSans-Bold-1b" d="M 2228 2088 
@@ -1890,10 +1895,11 @@ z
      <use xlink:href="#DejaVuSans-Bold-11" transform="translate(139.15625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-17" transform="translate(177.140625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-8" transform="translate(246.71875 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(346.921875 0)"/>
     </g>
    </g>
    <g id="text_7">
-    <!-- ממערכי הנתונים דוחים השערת אפס נכונה: -->
+    <!-- ‏ממערכי הנתונים דוחים השערת אפס נכונה: -->
     <g style="fill: #0b1b2b" transform="translate(83.892953 181.398381) scale(0.13256 -0.13256)">
      <use xlink:href="#DejaVuSans-1d"/>
      <use xlink:href="#DejaVuSans-52a" transform="translate(33.6875 0)"/>
@@ -1932,8 +1938,9 @@ z
      <use xlink:href="#DejaVuSans-538" transform="translate(1627.953125 0)"/>
      <use xlink:href="#DejaVuSans-534" transform="translate(1690.546875 0)"/>
      <use xlink:href="#DejaVuSans-534" transform="translate(1758.46875 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(1826.390625 0)"/>
     </g>
-    <!-- פער לצד החלפת ראש עיר, -->
+    <!-- ‏פער לצד החלפת ראש עיר, -->
     <g style="fill: #0b1b2b" transform="translate(171.91305 197.308216) scale(0.13256 -0.13256)">
      <use xlink:href="#DejaVuSans-f"/>
      <use xlink:href="#DejaVuSans-53e" transform="translate(31.78125 0)"/>
@@ -1957,8 +1964,9 @@ z
      <use xlink:href="#DejaVuSans-53e" transform="translate(980.890625 0)"/>
      <use xlink:href="#DejaVuSans-538" transform="translate(1037.34375 0)"/>
      <use xlink:href="#DejaVuSans-53a" transform="translate(1099.9375 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(1162.390625 0)"/>
     </g>
-    <!-- תפירה כברירת מחדל -->
+    <!-- ‏תפירה כברירת מחדל -->
     <g style="fill: #0b1b2b" transform="translate(207.725066 213.218052) scale(0.13256 -0.13256)">
      <use xlink:href="#DejaVuSans-532"/>
      <use xlink:href="#DejaVuSans-529" transform="translate(56.84375 0)"/>
@@ -1977,6 +1985,7 @@ z
      <use xlink:href="#DejaVuSans-52f" transform="translate(741.703125 0)"/>
      <use xlink:href="#DejaVuSans-53a" transform="translate(764.0625 0)"/>
      <use xlink:href="#DejaVuSans-540" transform="translate(826.515625 0)"/>
+     <use xlink:href="#DejaVuSans-3" transform="translate(892.234375 0)"/>
     </g>
    </g>
   </g>

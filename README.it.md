@@ -60,9 +60,9 @@ Ogni edizione ha le proprie figure e la Tabella 1 nella propria lingua. I lettor
 2. **Gli esempi di inversione di segno**: la stessa lacuna breve favorisce l'adattamento reale quando separa leader
    diversi che non ritornano, e può spingere il test verso il lato conservativo all'interno di un mandato o quando il
    leader ritorna (Sezione 3.2, con enumerazione esatta).
-3. **Una diagnosi** per decidere quando usare `nostitch`, che gli autori del pacchetto già forniscono: la posizione
-   della lacuna rispetto ai cambi di leader, l'autocorrelazione residua e l'ampiezza del test sotto l'ipotesi nulla con
-   la struttura reale.
+3. **Come decidere quando usare `nostitch`**, che gli autori del pacchetto già forniscono: misurare l'ampiezza del test
+   sotto l'ipotesi nulla con la struttura reale di mandati e lacune. La posizione della lacuna e l'autocorrelazione residua
+   aiutano a sospettare il problema, ma da sole non bastano.
 
 ## In sintesi
 

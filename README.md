@@ -59,9 +59,9 @@ Each edition has its figures and Table 1 in its own language. Hebrew readers are
 2. **The sign-change examples**: the same short gap favors the real fit when it separates different leaders who do
    not return, and can push the test to the conservative side inside a tenure or when the leader returns
    (Section 3.2, with exact enumeration).
-3. **A diagnosis** for deciding when to use `nostitch`, which the package authors already provide: the position of
-   the gap relative to leader changes, the residual autocorrelation and the test size under the null with the real
-   structure.
+3. **How to decide when to use `nostitch`**, which the package authors already provide: measure the test size under the null
+   with the real structure of tenures and gaps. The position of the gap and the residual autocorrelation help to suspect a
+   problem, but are not enough on their own.
 
 ## At a glance
 

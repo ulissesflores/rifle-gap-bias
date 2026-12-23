@@ -382,6 +382,8 @@ class Canvas:
         """
         if self.rtl:
             x, ha = self.width - x, {"left": "right", "right": "left"}.get(ha, ha)
+            # A line that starts with a Latin word would be laid out from left to right.
+            s = "\n".join("\u200f" + line for line in s.split("\n"))
         t = self.ax.text(x, y, s, ha=ha, **kw)
         if maxw:
             width = t.get_window_extent(self.fig.canvas.get_renderer()).width * 72 / self.fig.dpi

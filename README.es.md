@@ -60,9 +60,9 @@ Cada edición trae sus figuras y la Tabla 1 en su propio idioma. Los lectores de
 2. **Los ejemplos de cambio de signo**: la misma laguna corta favorece el ajuste real cuando separa líderes distintos
    que no regresan, y puede empujar la prueba hacia el lado conservador dentro de un mandato o cuando el líder regresa
    (Sección 3.2, con enumeración exacta).
-3. **Un diagnóstico** para decidir cuándo usar `nostitch`, que los autores del paquete ya ofrecen: la posición de la
-   laguna respecto a los cambios de líder, la autocorrelación residual y el tamaño de la prueba bajo la hipótesis nula
-   con la estructura real.
+3. **Cómo decidir cuándo usar `nostitch`**, que los autores del paquete ya ofrecen: medir el tamaño de la prueba bajo la
+   hipótesis nula con la estructura real de mandatos y lagunas. La posición de la laguna y la autocorrelación residual
+   ayudan a sospechar el problema, pero no bastan por sí solas.
 
 ## De un vistazo
 
