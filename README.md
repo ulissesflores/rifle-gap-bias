@@ -2,13 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-light.svg">
-  <img src="assets/brand/banner-dark.svg" width="100%" alt="Missing data at a change of mayor makes the test say the mayor matters: 89.4% of datasets reject a true null in the panel of 5,468 municipalities">
+  <img src="assets/brand/banner-dark.svg" width="100%" alt="Missing data at a change of mayor makes the test say the mayor matters: 89.4% of simulated datasets reject a true null at the 5% level, with serial correlation of 0.217, in the panel of 5,468 municipalities">
 </picture>
 
 # Does a mayor improve a city beyond chance? Missing data at a change of mayor makes the test say yes
 
-**In a large panel, one missing period next to a change of mayor, in many municipalities, is enough for Berry and
-Fowler's randomization inference test for leader effects (RIFLE) to detect a leader effect that does not exist.**
+**In simulated data where no mayor matters, one missing period next to a change of mayor in every municipality of a large
+panel makes Berry and Fowler's randomization inference test for leader effects (RIFLE) reject far more often than its
+nominal 5%, under serial correlation and with the package's default settings.**
 
 **English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -22,14 +23,15 @@ Fowler's randomization inference test for leader effects (RIFLE) to detect a lea
 </div>
 
 > [!IMPORTANT]
-> **Finding.** With autoregressive noise of coefficient 0.217 and no mayor effect at all, the package's default gap
-> stitching rejects the true null in **76.6%** of the datasets with the gap in period 9 and in **89.4%** with the gap
-> next to a change of mayor, in the panel of 5,468 Brazilian municipalities. With 50 municipalities, the same gap
-> gives 6.8% to 8.2%. The package's own `nostitch` option removes this inflation (1.2% to 2.0% in the full panel).
+> **Finding.** In simulated data with no mayor effect and serial correlation of 0.217, the 5% test rejected the true
+> null in **89.4%** of the datasets when every municipality was missing one period next to a change of mayor, in the panel of 5,468
+> Brazilian municipalities. With simulated outcomes and the missing-data pattern of a real index, in the 1,854
+> municipalities with a gap inside the series, it rejected in **34.8%**. The package's own `nostitch` option brought both
+> below 5%. All of this was measured in a Python translation of the package, not yet compared with the official Stata one.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/brand/cards-light.svg">
-  <img src="assets/brand/cards-dark.svg" width="100%" alt="Share of datasets that reject a true null with the gap next to a change of mayor: 6.8% with 50 municipalities, 35.2% with 1,000, 89.4% with 5,468; with the nostitch option, 1.2%">
+  <img src="assets/brand/cards-dark.svg" width="100%" alt="Share of simulated datasets that reject a true null at the 5% level, with serial correlation of 0.217 and the gap next to a change of mayor: 6.8% with 50 municipalities, 35.2% with 1,000, 89.4% with 5,468; with the nostitch option, 1.2%">
 </picture>
 
 <p align="center"><picture>
@@ -52,21 +54,23 @@ Each edition has its figures and Table 1 in its own language. Hebrew readers are
 ## What this work contributes
 
 1. **The size of the problem** on the real tenure structure of a large panel, in a translation of the default path
-   of the official code: from a few points with 50 municipalities to 89.4% with 5,468.
+   of the official code: with the gap next to a change of mayor, from 6.8% with 50 municipalities (95% interval 4.75 to 9.37, which includes 5%)
+   to 89.4% with 5,468.
 2. **The sign-change examples**: the same short gap favors the real fit when it separates different leaders who do
    not return, and can push the test to the conservative side inside a tenure or when the leader returns
    (Section 3.2, with exact enumeration).
-3. **A diagnosis** for deciding when to use `nostitch`, which the package authors already provide: the position of
-   the gap relative to leader changes, the residual autocorrelation and the test size under the null with the real
-   structure.
+3. **How to decide when to use `nostitch`**, which the package authors already provide: measure the test size under the null
+   with the real structure of tenures and gaps. The position of the gap and the residual autocorrelation help to suspect a
+   problem, but are not enough on their own.
 
 ## At a glance
 
 | Item | Value |
 |---|---|
 | Test studied | RIFLE (Berry & Fowler, 2021), Stata package `rifle` (SSC S458461), default path |
-| Structure | real tenures of 5,468 municipalities, ten half-terms from 2005 to 2024 |
-| Outcome | synthetic: Gaussian AR(1), ρ = 0.217 (calibrated on the origin study's index) |
+| Structure | real tenures of 5,468 municipalities, ten half-terms from 2005 to 2024 (of 5,568: those with a mayor in all ten periods and at least two mayors) |
+| Outcome | synthetic: Gaussian AR(1), ρ = 0.217 (calibrated on the origin study's index; the autocorrelation measured in the index was 0.084, before bias correction) |
+| Nominal level | 5%: a test of the right size rejects a true null in 5% of the datasets |
 | Cells | 500 datasets and 1,000 permutations each; exact Clopper-Pearson intervals |
 
 ## Quick start
@@ -89,13 +93,20 @@ Expected output of the light path (the `chain_head` is the one of the sealed run
 
 ## Results
 
-| Cell (faithful port of the package) | 50 municipalities | 1,000 | 5,468 |
+| Cell (Python translation, not compared with Stata) | 50 municipalities | 1,000 | 5,468 |
 |---|---|---|---|
 | Gap next to a change of mayor, stitched | 6.8% | 35.2% | 89.4% |
 | Gap in period 9, stitched | 8.2% | 26.2% | 76.6% |
 | Random interior gap, stitched | 7.8% | 14.4% | 34.6% |
+| Gap next to a change of mayor, `nostitch` | — | — | 1.2% |
 | Gap in period 9, `nostitch` | — | 4.6% | 1.6% |
+| Random gap, two or more mayors per block, `nostitch` | — | 6.2% (869 municipalities) | — |
 | No gap | — | 2.2% | 0.2% |
+
+Every cell above has serial correlation of 0.217. Without it, the gap in period 9 gives 6.4% with 1,000 municipalities
+(95% interval 4.42 to 8.92), compatible with 5%. With the missing-data pattern of the origin study's index, in the 1,854
+municipalities with an interior gap, stitching gives 34.8% and `nostitch` 3.6%. In the full panel `nostitch` is
+conservative: it rejects less than 5%, though more than the 0.2% with no gap.
 
 ![Figure 2](output/figures/fig2_escala.en.png)
 
@@ -108,7 +119,8 @@ The full Table 1, with the effective number of municipalities and observations i
 |---|---|
 | Default stitching inflates test size when the gap separates different mayors, under serial correlation, and more so in the large panels examined | That any published result by Berry and Fowler is wrong |
 | `nostitch` removes this inflation in the cells tested, with power similar to the control where it was measured | That `nostitch` is a universal guarantee, or that it preserves power at every gap position |
-| The share of gaps next to a change of leader is a useful diagnosis | That it is a sufficient rule; or that the relation with N is isolated from panel composition |
+| These rates hold for a Python translation of the package's default path | That the official Stata package was run: the comparison script in `stata/` is untested |
+| With default stitching, in the three gap patterns tested, rejection is higher with 1,000 than with 50 municipalities, and higher still with 5,468 | That this relation is isolated from the composition of the panel |
 
 **Frozen, not re-run here:** the origin study's own simulation engine, the old pilot and the analysis of the real
 data (they depend on data with personal identifiers). See [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
@@ -129,7 +141,7 @@ and the origin hash chains are in Portuguese and stay as recorded: translating t
 ## Layout
 
 ```text
-code/            rifle.ado port, anonymized panel, faithful-port simulations, results assembly
+code/            rifle.ado port, anonymized panel, Python-translation simulations, results assembly
 data/            mandatos.csv (anonymized tenures), mascara_indice.csv, parametros.json,
                  PREREGISTRATION.md, numeros_publicados.json (every anchored number of the paper, per edition)
 data/congelado/  21 outputs of the origin study with pinned sha256
@@ -153,6 +165,8 @@ tests/           tests that lock the published numbers
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--6034--7765-a6ce39)](https://orcid.org/0000-0002-6034-7765)
 [![Website](https://img.shields.io/badge/website-ulissesflores.com-black)](https://ulissesflores.com)
 [![Lattes](https://img.shields.io/badge/Lattes-6905246706890561-blue)](http://lattes.cnpq.br/6905246706890561)
+
+[Project page](https://ulissesflores.com/en/repositorios/rifle-gap-bias)
 
 ## Citation
 
