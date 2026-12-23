@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright 2026 Carlos Ulisses Flores (Codex Hash Ltda.)
-"""Check that the rates in the five READMEs are the ones in ``output/results.json``.
+"""Check the opening, two ``nostitch`` rows and the paragraph below the table of the five READMEs.
+
+The expected values are read from ``output/results.json``.
 
 Kept beside the pictures, outside the provenance chain, because it checks presentation only.
 

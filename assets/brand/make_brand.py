@@ -123,7 +123,7 @@ LANGS = {
         "rtl": False,
         "kicker": "REPLICATION PACKAGE · RIFLE TEST, BERRY AND FOWLER",
         "title": ("Missing data at a change of mayor", "makes the test say the mayor matters"),
-        "thesis": "Serial correlation of {rho}: a 5% test rejects far more than 5% of true nulls.",
+        "thesis": "Simulation, correlation {rho}, Python translation: a 5% test over-rejects in large panels.",
         "sub": "Panel of {n} municipalities · {bases} datasets per cell · {perm} permutations each",
         "hero": "of datasets reject a true null:\ngap next to a change of mayor,\ndefault stitching",
         "cards": (
@@ -132,7 +132,7 @@ LANGS = {
                 "Gap next to a change of\nmayor, default stitching.\nNominal level: 5%.",
             ),
             ("1,000 MUNICIPALITIES", "The same gap and the same\ndefault, in a larger panel."),
-            ("5,468 MUNICIPALITIES", "The full Brazilian panel:\nthe test rejects most nulls."),
+            ("5,468 MUNICIPALITIES", "The same gap, in all the\nmunicipalities of the panel."),
             ("5,468, OPTION NOSTITCH", "Same gap, the package's own\noption nostitch."),
         ),
     },
@@ -141,7 +141,7 @@ LANGS = {
         "rtl": False,
         "kicker": "PACOTE DE REPLICAÇÃO · TESTE RIFLE, BERRY E FOWLER",
         "title": ("Dado faltando na troca de prefeito", "faz o teste dizer que o prefeito importa"),
-        "thesis": "Correlação serial de {rho}: um teste a 5% rejeita muito mais que 5% das nulas.",
+        "thesis": "Simulação, correlação {rho}, tradução para Python: teste a 5% rejeita demais em painel grande.",
         "sub": "Painel de {n} municípios · {bases} bases por célula · {perm} permutações cada",
         "hero": "das bases rejeitam uma hipótese\nnula verdadeira: lacuna junto a\numa troca de prefeito, junção padrão",
         "cards": (
@@ -152,7 +152,7 @@ LANGS = {
             ("1.000 MUNICÍPIOS", "A mesma lacuna e o mesmo\npadrão, em um painel maior."),
             (
                 "5.468 MUNICÍPIOS",
-                "O painel brasileiro completo:\no teste rejeita a maioria das\nhipóteses nulas verdadeiras.",
+                "A mesma lacuna, em todos os\nmunicípios do painel.",
             ),
             ("5.468, OPÇÃO NOSTITCH", "A mesma lacuna, com a opção\nnostitch do próprio pacote."),
         ),
@@ -163,9 +163,9 @@ LANGS = {
         "kicker": "PAQUETE DE REPLICACIÓN · PRUEBA RIFLE, BERRY Y FOWLER",
         "title": (
             "Datos faltantes en el cambio de alcalde",
-            "hacen que la prueba diga que importa",
+            "hacen decir a la prueba que él importa",
         ),
-        "thesis": "Correlación serial de {rho}: una prueba al 5% rechaza mucho más del 5% de las nulas.",
+        "thesis": "Simulación, correlación {rho}, traducción a Python: prueba al 5% rechaza de más en panel grande.",
         "sub": "Panel de {n} municipios · {bases} bases por celda · {perm} permutaciones cada una",
         "hero": "de las bases rechazan una hipótesis\nnula verdadera: laguna junto a un cambio\nde alcalde, unión por defecto",
         "cards": (
@@ -179,7 +179,7 @@ LANGS = {
             ),
             (
                 "5.468 MUNICIPIOS",
-                "El panel brasileño completo:\nla prueba rechaza la mayoría de\nlas hipótesis nulas.",
+                "La misma laguna, en todos\nlos municipios del panel.",
             ),
             (
                 "5.468, OPCIÓN NOSTITCH",
@@ -192,7 +192,7 @@ LANGS = {
         "rtl": False,
         "kicker": "PACCHETTO DI REPLICAZIONE · TEST RIFLE, BERRY E FOWLER",
         "title": ("Dati mancanti al cambio di sindaco", "fanno dire al test che il sindaco conta"),
-        "thesis": "Correlazione seriale di {rho}: un test al 5% rifiuta molto più del 5% delle nulle.",
+        "thesis": "Simulazione, correlazione {rho}, traduzione in Python: un test al 5% rifiuta troppo in panel ampi.",
         "sub": "Panel di {n} comuni · {bases} basi per cella · {perm} permutazioni ciascuna",
         "hero": "delle basi rifiuta un'ipotesi nulla\nvera: lacuna accanto a un cambio\ndi sindaco, unione predefinita",
         "cards": (
@@ -203,7 +203,7 @@ LANGS = {
             ("1.000 COMUNI", "La stessa lacuna e la stessa\nimpostazione, in un panel più grande."),
             (
                 "5.468 COMUNI",
-                "Il panel brasiliano completo:\nil test rifiuta la maggior parte\ndelle ipotesi nulle.",
+                "La stessa lacuna, in tutti\ni comuni del panel.",
             ),
             ("5.468, OPZIONE NOSTITCH", "La stessa lacuna, con l'opzione\nnostitch del pacchetto."),
         ),
@@ -213,13 +213,13 @@ LANGS = {
         "rtl": True,
         "kicker": "חבילת שחזור · מבחן RIFLE, ברי ופאולר",
         "title": ("נתונים חסרים בהחלפת ראש עיר", "גורמים למבחן לומר שראש העיר משנה"),
-        "thesis": "מתאם סדרתי של {rho}: מבחן ברמה של 5% דוחה הרבה יותר מ-5% מהשערות האפס הנכונות.",
-        "sub": "פאנל של {n} עיריות · {bases} מאגרי נתונים בכל תא · {perm} תמורות בכל אחד",
-        "hero": "מהמאגרים דוחים השערת אפס נכונה:\nפער לצד החלפת ראש עיר,\nתפירה כברירת מחדל",
+        "thesis": "סימולציה, מתאם {rho}, תרגום ל-Python: מבחן ברמה של 5% דוחה יתר על המידה בפאנל גדול.",
+        "sub": "פאנל של {n} רשויות · {bases} מערכי נתונים בכל תא · {perm} תמורות בכל אחד",
+        "hero": "ממערכי הנתונים דוחים השערת אפס נכונה:\nפער לצד החלפת ראש עיר,\nתפירה כברירת מחדל",
         "cards": (
-            ("50 עיריות", "פער לצד החלפת ראש עיר,\nתפירה כברירת מחדל.\nרמה נומינלית: 5%."),
-            ("1,000 עיריות", "אותו פער ואותה ברירת מחדל,\nבפאנל גדול יותר."),
-            ("5,468 עיריות", "הפאנל הברזילאי המלא:\nהמבחן דוחה את רוב השערות האפס."),
+            ("50 רשויות", "פער לצד החלפת ראש עיר,\nתפירה כברירת מחדל.\nרמה נומינלית: 5%."),
+            ("1,000 רשויות", "אותו פער ואותה ברירת מחדל,\nבפאנל גדול יותר."),
+            ("5,468 רשויות", "אותו פער, בכל הרשויות\nשל הפאנל."),
             ("5,468, האפשרות NOSTITCH", "אותו פער, עם האפשרות\nnostitch של החבילה עצמה."),
         ),
     },
